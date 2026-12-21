@@ -1,0 +1,8 @@
+@use "sass:color";
+@use "sass:list";
+@import "./global.scss";
+@import "uikit/src/scss/variables.scss";
+@import "uikit/src/scss/mixins.scss";
+// hooks, vars
+@import "uikit/src/scss/uikit.scss";
+
