@@ -1,6 +1,7 @@
 ---
 import "../styles/site.scss";
 import Head from "../components/Head.astro";
+import Header from "../components/Header.astro";
 ---
 <!doctype html>
 <html lang="en">
@@ -8,6 +9,12 @@ import Head from "../components/Head.astro";
 		<Head />
 	</head>
 	<body>
+		<Header />
 		<slot />
+		<script>
+		import UIkit from 'uikit';
+		import Icons from 'uikit/dist/js/uikit-icons';
+		UIkit.use(Icons);	
+		</script>
 	</body>
 </html>

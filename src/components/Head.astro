@@ -1,5 +1,6 @@
 ---
 import ogDefaultImage from "../assets/images/og-default-image.jpg";
+import { Font } from "astro:assets";
 
 const {
   title = "Construction and Real Estate Services in the SF Bay Area",
@@ -7,6 +8,11 @@ const {
   ogimage = ogDefaultImage,
 } = Astro.props;
 ---
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" href="/favicon.ico" />
+<meta name="generator" content={Astro.generator} />
 <link rel="sitemap" href="/sitemap-index.xml">
 <title>{title} | Bay Constructive Works</title>
 <meta name="description" content={description}>
@@ -15,17 +21,9 @@ const {
 <meta property="og:url" content={Astro.url} />
 <meta property="og:description" content={description} />
 <meta property="og:image" content={ogimage.src} />
-<meta property="og:image:alt" content="">
-
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width" />
-<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-<link rel="icon" href="/favicon.ico" />
-<meta name="generator" content={Astro.generator} />
+<meta property="og:image:alt" content={ogimage.alt} />
+<Font cssVariable="--font-global" />
 <!-- ######### REMOVE FOR PRODUCTION ######### -->
 <!-- ######### REMOVE FOR PRODUCTION ######### -->
 <!-- ######### REMOVE FOR PRODUCTION ######### -->
 <meta name="robots" content="noindex, nofollow">
-<!-- ######### REMOVE FOR PRODUCTION ######### -->
-<!-- ######### REMOVE FOR PRODUCTION ######### -->
-<!-- ######### REMOVE FOR PRODUCTION ######### -->
