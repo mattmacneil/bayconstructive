@@ -1,0 +1,31 @@
+---
+import ogDefaultImage from "../assets/images/og-default-image.jpg";
+
+const {
+  title = "Construction and Real Estate Services in the SF Bay Area",
+  description = "Bay Constructive provides construction services and strategic real estate guidance throughout the San Francisco Bay Area.",
+  ogimage = ogDefaultImage,
+} = Astro.props;
+---
+<link rel="sitemap" href="/sitemap-index.xml">
+<title>{title} | Bay Constructive Works</title>
+<meta name="description" content={description}>
+<meta property="og:title" content={title} />
+<meta property="og:type" content="website" />
+<meta property="og:url" content={Astro.url} />
+<meta property="og:description" content={description} />
+<meta property="og:image" content={ogimage.src} />
+<meta property="og:image:alt" content="">
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" href="/favicon.ico" />
+<meta name="generator" content={Astro.generator} />
+<!-- ######### REMOVE FOR PRODUCTION ######### -->
+<!-- ######### REMOVE FOR PRODUCTION ######### -->
+<!-- ######### REMOVE FOR PRODUCTION ######### -->
+<meta name="robots" content="noindex, nofollow">
+<!-- ######### REMOVE FOR PRODUCTION ######### -->
+<!-- ######### REMOVE FOR PRODUCTION ######### -->
+<!-- ######### REMOVE FOR PRODUCTION ######### -->
