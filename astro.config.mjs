@@ -6,11 +6,10 @@ export default defineConfig({
     defaultLocale: "en",
     },
     fonts: [{
-      name: "DM Sans",
+      name: "Manrope",
       cssVariable: "--font-global",
       provider: fontProviders.google(),
-      // Default included:
-      weights: [300, 400, 500, 600, 700, 800,900],
+      weights: [300, 400, 500, 600, 700, 800],
       // styles: ["normal", "italic"],
       // subsets: ["latin"],
       // fallbacks: ["sans-serif"],
