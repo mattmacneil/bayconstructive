@@ -18,15 +18,15 @@ import homeHeroBackground3 from '../assets/images/home-hero-background-10.jpg';
 
 <section class="uk-background-muted uk-paddings-small">
 <div class="uk-container uk-container-large">
-	<div class="uk-child-width-expand@m uk-grid-medium uk-grid-match" uk-grid uk-height-match="target: > div > .snorb">
-		<div>
+	<div style="margin-top: -50px;" class="uk-child-width-expand@m uk-grid-medium uk-grid-match uk-margin-large-bottom" uk-grid uk-height-match="target: > div > .snorb">
+		<div class="blarb">
 			<div 
-				class="snorb uk-background-primary uk-background-cover uk-background-top-left"
+				class="snorb blarb uk-background-primary uk-background-cover uk-background-top-left"
 				style={`background-image: url('${homeHeroBackground.src}');`}
 			>
-				<div class="herobg uk-padding uk-light uk-height-1-1">
+				<div class="herobg blarb uk-padding uk-light uk-height-1-1">
 					<h2 class="uk-h2" style="font-weight:800;">Workshop Division</h2>
-					<p class="uk-h4">We are construction experts who bring exceptional skill and precision to every project.</p>
+					<p class="uk-h5 uk-margin-remove-bottom">We are construction experts who bring exceptional skill and precision to every project.</p>
 				</div>
 			</div>
 			<div class="uk-padding" style="background-color: #fff;">
@@ -35,14 +35,14 @@ import homeHeroBackground3 from '../assets/images/home-hero-background-10.jpg';
 				wow
 			</div>
 		</div><!-- left -->
-		<div>
+		<div class="blarb">
 			<div 
-				class="snorb uk-background-primary uk-background-cover uk-background-top-left"
+				class="snorb blarb uk-background-primary uk-background-cover uk-background-top-left"
 				style={`background-image: url('${homeHeroBackground2.src}');`}
 			>
-				<div class="herobg1 uk-padding uk-light uk-height-1-1">
+				<div class="herobg1 blarb uk-padding uk-light uk-height-1-1">
 					<h2 class="uk-h2" style="font-weight:800;">Realty Services Division</h2>
-					<p class="uk-h4">Our tailored guidance helps you navigate transactions smoothly and achieve their property goals with confidence.</p>
+					<p class="uk-h5 uk-margin-remove-bottom">Our tailored guidance helps you navigate transactions smoothly and achieve their property goals with confidence.</p>
 				</div>
 			</div>
 			<div class="uk-padding" style="background-color: #fff;">
@@ -72,12 +72,13 @@ import homeHeroBackground3 from '../assets/images/home-hero-background-10.jpg';
 
 .hero-outer {
     position: relative;
-    isolation: isolate;
+    
 
     &::before {
         content: "";
         position: absolute;
         inset: 0;
+		background-attachment: fixed;
         background-image: var(--heroImage);
         background-size: cover;
 		background-repeat: no-repeat;
@@ -85,6 +86,11 @@ import homeHeroBackground3 from '../assets/images/home-hero-background-10.jpg';
         opacity: 0.12;
         z-index: -1;
     }
+}
+
+.blarb {
+	border-top-left-radius: 10px;
+	border-top-right-radius: 10px;
 }
 
 </style>
