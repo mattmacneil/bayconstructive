@@ -5,6 +5,7 @@
    $color-blue: #123d68;
    $color-white: #fafaf7;
    $color-orange: #ff583e;
+   $color-secondary: #89B6A5;
 // $global-margin: 20px !default;
 // $accordion-default-item-margin-top: $global-margin !default;
 // $accordion-default-title-gap: 15px !default;
@@ -970,7 +971,7 @@
 // $dropcap-font-size: (($global-line-height * 3) * 1em) !default;
 // $dropcap-line-height: 1 !default;
    $logo-font-size: inherit; // $global-large-font-size !default;
-// $logo-font-family: $global-font-family !default;
+   $logo-font-family: var(--font-heading); // $global-font-family !default;
 // $logo-color: $global-emphasis-color !default;
    $logo-hover-color: $color-orange; // $global-emphasis-color !default;
 // $dragover-box-shadow: 0 0 20px rgba(100,100,100,0.3) !default;
