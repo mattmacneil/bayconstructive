@@ -1,17 +1,23 @@
 ---
 import homeHeroBackground from '../assets/images/home-hero-background-5.jpg';
 import homeHeroBackground2 from '../assets/images/home-hero-background-4.jpg';
+import homeHeroBackground3 from '../assets/images/home-hero-background-10.jpg';
 ---
 
-	<div class="uk-container uk-container-large uk-margin-large-top">
-		<div class="uk-width-2-3@l uk-width-1-2@sxl">
-			<h1 class="uk-heading-small" style="font-weight:900;">We provide integrated construction services and strategic real estate guidance.</h1>
-			<h2 class="uk-h4">Our specialists, versed in the nuances of the SF Bay Area market, manage property improvement projects and real estate transactions from start to finish with a client-focused approach.</h2>
+	<div class="hero-outer">
+		<div class="uk-container uk-container-large uk-padding-large">
+		<div class="hero-inner uk-padding-large">
+			<div class="hero-content uk-width-2-3@l">
+				<h1 class="uk-h1" style="font-weight:900;">We provide integrated construction services and strategic real estate guidance.</h1>
+				<h2 class="uk-h4">Our specialists, versed in the nuances of the SF Bay Area market, manage property improvement projects and real estate transactions from start to finish with a client-focused approach.</h2>
+			</div>
+		</div>
 		</div>
 	</div>
 
-<section class="uk-background-muted uk-padding-small uk-margin-large-top">
-<div class="uk-container uk-container-xlarge uk-margin-large-top">
+
+<section class="uk-background-muted uk-paddings-small">
+<div class="uk-container uk-container-large">
 	<div class="uk-child-width-expand@m uk-grid-medium uk-grid-match" uk-grid uk-height-match="target: > div > .snorb">
 		<div>
 			<div 
@@ -62,3 +68,23 @@ import homeHeroBackground2 from '../assets/images/home-hero-background-4.jpg';
     </div>
 
 
+<style define:vars={{ heroImage: `url('${homeHeroBackground3.src}')` }}>
+
+.hero-outer {
+    position: relative;
+    isolation: isolate;
+
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: var(--heroImage);
+        background-size: cover;
+		background-repeat: no-repeat;
+        background-position: right top;
+        opacity: 0.12;
+        z-index: -1;
+    }
+}
+
+</style>
