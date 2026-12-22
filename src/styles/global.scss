@@ -2,6 +2,9 @@
 @use "sass:math";
 @use "sass:color";
 
+   $color-blue: #123d68;
+   $color-white: #fafaf7;
+   $color-orange: #ff583e;
 // $global-margin: 20px !default;
 // $accordion-default-item-margin-top: $global-margin !default;
 // $accordion-default-title-gap: 15px !default;
@@ -13,7 +16,7 @@
    $global-emphasis-color: $global-color; // #333 !default;
 // $accordion-default-title-hover-color: $global-color !default;
 // $accordion-default-content-margin-top: $global-margin !default;
-// $global-inverse-color: #fff !default;
+   $global-inverse-color: $color-white;// #fff !default;
 // $alert-margin-vertical: $global-margin !default;
 // $alert-padding: 15px !default;
 // $alert-padding-right: $alert-padding + 14px !default;
@@ -57,7 +60,7 @@
 // $article-meta-line-height: 1.4 !default;
 // $global-muted-color: #999 !default;
 // $article-meta-color: $global-muted-color !default;
-   $global-background: #fafaf7; // #fff !default;
+   $global-background: $color-white; // #fff !default;
 // $background-default-background: $global-background !default;
 // $background-muted-background: $global-muted-background !default;
 // $background-primary-background: $global-primary-background !default;
@@ -664,7 +667,7 @@
 // $nav-dividers-margin-top: 5px !default;
 // $nav-dividers-border-width: $global-border-width !default;
 // $nav-dividers-border: $global-border !default;
-   $navbar-background: transparent;// $global-muted-background !default;
+   // $navbar-background: transparent;// $global-muted-background !default;
 // $navbar-gap: 0px !default;
 // $navbar-color-mode: dark !default;
 // $navbar-nav-gap: 0px !default;
@@ -969,7 +972,7 @@
    $logo-font-size: inherit; // $global-large-font-size !default;
 // $logo-font-family: $global-font-family !default;
 // $logo-color: $global-emphasis-color !default;
-   $logo-hover-color: #ff583e; // $global-emphasis-color !default;
+   $logo-hover-color: $color-orange; // $global-emphasis-color !default;
 // $dragover-box-shadow: 0 0 20px rgba(100,100,100,0.3) !default;
 // $deprecated: false !default;
 // $breakpoint-small: 640px !default;
@@ -989,7 +992,4 @@
 // $width-large-width: 450px !default;
 // $width-xlarge-width: 600px !default;
 // $width-2xlarge-width: 750px !default;
-   $inverse-global-color-mode: none; // light !default;
-
-   // #ff583e - orange
-   // #123d68 - blue
+// $inverse-global-color-mode: none; // light !default;
