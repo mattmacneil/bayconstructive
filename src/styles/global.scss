@@ -3,7 +3,7 @@
 @use "sass:color";
 
    $color-beige: #f2ecdf; // #f0ece6; // #f0eae4;
-   $color-beige-dark: color.adjust($color-beige, $lightness: -10%); // #e4dacf; // #f4ede5; // #e0ccb6;
+   $color-beige-dark: color.adjust($color-beige, $lightness: -8%); // #e4dacf; // #f4ede5; // #e0ccb6;
    $color-blue: #123d68;
    $color-decor: #c8c1b2;
    $color-white: #F8F8F3;
