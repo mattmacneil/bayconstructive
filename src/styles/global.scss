@@ -2,10 +2,13 @@
 @use "sass:math";
 @use "sass:color";
 
+   $color-beige: #f0eae4;
+   $color-beige-dark: #e4dacf; // #f4ede5; // #e0ccb6;
    $color-blue: #123d68;
-   $color-white: #fafaf7;
-   $color-orange: #ff583e;
-   $color-secondary: #89B6A5;
+   $color-decor: #c8c1b2;
+   $color-white: #F8F8F3;
+   $color-orange: #C44900; // #ff583e;
+   $color-secondary: #3d6c65; // #6fa098; // #89B6A5;
 // $global-margin: 20px !default;
 // $accordion-default-item-margin-top: $global-margin !default;
 // $accordion-default-title-gap: 15px !default;
@@ -21,7 +24,7 @@
 // $alert-margin-vertical: $global-margin !default;
 // $alert-padding: 15px !default;
 // $alert-padding-right: $alert-padding + 14px !default;
-   $global-muted-background: #f4f2f2; // #f8f8f8 !default;
+   $global-muted-background: $color-beige-dark; // #ffeed6; // #f8f8f8 !default;
 // $alert-background: $global-muted-background !default;
 // $alert-color: $global-color !default;
 // $alert-close-top: $alert-padding + 5px !default;
@@ -44,7 +47,7 @@
 // $global-medium-gutter: 40px !default;
 // $align-margin-horizontal-l: $global-medium-gutter !default;
 // $animation-duration: 0.5s !default;
-// $animation-fade-duration: 0.8s !default;
+   $animation-fade-duration: 0.6s; // 0.8s !default;
 // $animation-stroke-duration: 2s !default;
 // $animation-kenburns-duration: 15s !default;
 // $animation-fast-duration: 0.1s !default;
@@ -61,7 +64,7 @@
 // $article-meta-line-height: 1.4 !default;
 // $global-muted-color: #999 !default;
 // $article-meta-color: $global-muted-color !default;
-   $global-background: $color-white; // #fff !default;
+   $global-background: $color-beige; // #fff !default;
 // $background-default-background: $global-background !default;
 // $background-muted-background: $global-muted-background !default;
 // $background-primary-background: $global-primary-background !default;
@@ -127,7 +130,7 @@
 // $base-hr-margin-vertical: $global-margin !default;
 // $global-border-width: 1px !default;
 // $base-hr-border-width: $global-border-width !default;
-// $global-border: #e5e5e5 !default;
+   $global-border: $color-decor; //#DED8CB; // #e5e5e5 !default;
 // $base-hr-border: $global-border !default;
 // $base-blockquote-font-size: $global-medium-font-size !default;
 // $base-blockquote-line-height: 1.5 !default;
@@ -175,7 +178,7 @@
 // $button-default-hover-color: $global-emphasis-color !default;
 // $button-default-active-background: color.adjust($button-default-background, $lightness: -10%) !default;
 // $button-default-active-color: $global-emphasis-color !default;
-// $button-primary-background: $global-primary-background !default;
+   $button-primary-background: $color-orange; // $global-primary-background !default;
 // $button-primary-color: $global-inverse-color !default;
 // $button-primary-hover-background: color.adjust($button-primary-background, $lightness: -5%) !default;
 // $button-primary-hover-color: $global-inverse-color !default;

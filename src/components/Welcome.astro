@@ -1,13 +1,13 @@
 ---
 import homeHeroBackground from '../assets/images/home-hero-background-5.jpg';
 import homeHeroBackground2 from '../assets/images/home-hero-background-4.jpg';
-import homeHeroBackground3 from '../assets/images/home-hero-background-10.jpg';
+import homeHeroBackground3 from '../assets/images/hero-sf-map-1.png';
 ---
 
 	<div class="hero-outer">
 		<div class="uk-container uk-container-large uk-padding-large">
 		<div class="hero-inner uk-padding-large">
-			<div class="hero-content uk-width-3-4@l">
+			<div class="hero-content uk-width-3-4@l uk-animation-fade">
 				<!-- <h1 class="uk-heading-small" style="font-weight:900;">We provide integrated construction services and strategic real estate guidance.</h1> -->
 				<h1 class="uk-heading-small heading-font" style="font-weight:900;">Where construction expertise meets real estate insight.</h1>
 				<h2 class="uk-h4">Our specialists, versed in the nuances of the SF Bay Area market, manage property improvement projects and real estate transactions from start to finish with a client-focused approach.</h2>
@@ -17,40 +17,46 @@ import homeHeroBackground3 from '../assets/images/home-hero-background-10.jpg';
 	</div>
 
 
-<section class="uk-background-muted uk-paddings-small">
+<section class="uk-background-mudted uk-paddings-small">
 <div class="uk-container uk-container-large">
-	<div style="margin-top: -50px;" class="uk-child-width-expand@m uk-grid-medium uk-grid-match uk-margin-large-bottom" uk-grid uk-height-match="target: > div > .snorb">
-		<div class="blarb">
+	<div 
+		style="margin-top: -50px;" 
+		class="uk-child-width-expand@m uk-grid-medium uk-grid-match uk-margin-large-bottom" 
+		uk-grid 
+		uk-height-match="target: > div > .snorb"
+		uk-scrollspy="target: div > .blarb; cls: uk-animation-fade;">
+		<div class="blarb" uk-scrollspy="cls: uk-animation-slide-left; repeat: true">
 			<div 
 				class="snorb blarb uk-background-primary uk-background-cover uk-background-top-left"
 				style={`background-image: url('${homeHeroBackground.src}');`}
 			>
 				<div class="herobg blarb uk-padding uk-light uk-height-1-1">
-					<h2 class="uk-h2 heading-font" style="font-weight:800;">Workshop Division</h2>
-					<p class="uk-h5 uk-margin-remove-bottom">We are construction experts who bring exceptional skill and precision to every project.</p>
+					<h2 class="uk-h3 heading-font" style="font-weight:800; color: #F8F8F3" >Workshop Division</h2>
+					<p class="uk-h5 uk-margin-remove-bottom" style="color: #F8F8F3;">We are construction experts who bring exceptional skill and precision to every project.</p>
 				</div>
 			</div>
-			<div class="uk-padding" style="background-color: #fff; border: 1px solid #ddd; border-top: none; border-bottom-left-radius: 10px; border-bottom-right-radius: 10px;">
+			<div class="uk-padding" style="background-color: #F8F8F3; border: 1px solid #dfe0df; border-top: none; border-bottom-left-radius: 10px; border-bottom-right-radius: 10px;">
 				<ul class="uk-list uk-list-divider">
-					<li>List item 1</li>
+					<li>List item 1!</li>
 					<li>List item 2</li>
 					<li>List item 3</li>
 				</ul>
+				<button class="uk-button uk-button-primary uk-button" type="button">Connect</button>
 			</div>
 		</div><!-- left -->
-		<div class="blarb">
+		<div class="blarb" uk-scrollspy="cls: uk-animation-slide-right; repeat: true">
 			<div 
 				class="snorb blarb uk-background-primary uk-background-cover uk-background-top-left"
 				style={`background-image: url('${homeHeroBackground2.src}');`}
 			>
 				<div class="herobg1 blarb uk-padding uk-light uk-height-1-1">
-					<h2 class="uk-h2 heading-font" style="font-weight:800;">Realty Services Division</h2>
-					<p class="uk-h5 uk-margin-remove-bottom">Our tailored guidance helps you navigate transactions smoothly and achieve their property goals with confidence.</p>
+					<h2 class="uk-h3 heading-font" style="font-weight: 800; color: #F8F8F3;">Realty Services Division</h2>
+					<p class="uk-h5 uk-margin-remove-bottom" style="color: #F8F8F3;">Our tailored guidance helps you navigate transactions smoothly and achieve their property goals with confidence.</p>
 				</div>
 			</div>
-			<div class="uk-padding" style="background-color: #fff; border: 1px solid #ddd; border-top: none; border-bottom-left-radius: 10px; border-bottom-right-radius: 10px;">
+			<div class="bc-background-white uk-padding" style="border: 1px solid #dfe0df; border-top: none; border-bottom-left-radius: 10px; border-bottom-right-radius: 10px;">
 				<ul class="uk-list uk-list-divider">
-					<li>List item 1</li>
+					<li>List item 1??</li>
 					<li>List item 2</li>
 					<li>List item 3</li>
 					<li>List item 1</li>
@@ -90,8 +96,8 @@ import homeHeroBackground3 from '../assets/images/home-hero-background-10.jpg';
         background-image: var(--heroImage);
         background-size: cover;
 		background-repeat: no-repeat;
-        background-position: right top;
-        opacity: 0.12;
+        background-position: right bottom;
+        opacity: 0.1;
         z-index: -1;
     }
 }

@@ -3,7 +3,15 @@
 @import "./global.scss";
 @import "uikit/src/scss/variables.scss";
 @import "uikit/src/scss/mixins.scss";
-// hooks, vars
+
+@mixin hook-button-default() { 
+    border-radius: 5px;
+}
+
+@mixin hook-button-primary() { 
+    border-radius: 5px;
+}
+
 @import "uikit/src/scss/uikit.scss";
 
 .herobg {
@@ -17,4 +25,12 @@
 .heading-font {
     font-family: var(--font-heading);
     font-weight: 800;
+}
+
+.bc-background-beige {
+    background-color: $color-beige;
+}
+
+.bc-background-white {
+    background-color: $color-white;
 }
